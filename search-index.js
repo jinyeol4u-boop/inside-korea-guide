@@ -1244,5 +1244,13 @@ window.IKG_INDEX=[
  {"t": "Mungyeong Saejae Open Set: How to Visit from Seoul", "u": "/mungyeong-saejae-open-set-day-trip", "p": "2026-11-27", "i": "/images/mungyeong-saejae-open-set-day-trip.svg", "d": "KTX-Eum from Pangyo, the free local bus, 2,000 won set entry and the old three-gate mountain pass, checked November 27, 2026.", "s": "Destinations"},
  {"t": "Korean Historical Dramas: A Beginner's Guide", "u": "/korean-historical-drama-beginners-guide", "p": "2026-11-27", "i": "/images/korean-historical-drama-beginners-guide.svg", "d": "Traditional vs fusion sageuk, eras from the Three Kingdoms to Joseon, court titles and where to see the history, checked November 27, 2026.", "s": "Culture"},
  {"t": "Cheongnyeongpo, Yeongwol: Danjong's Exile Site Guide", "u": "/cheongnyeongpo-yeongwol-danjong-visit-guide", "p": "2026-11-28", "i": "/images/cheongnyeongpo-yeongwol-danjong-visit-guide.svg", "d": "Danjong's Yeongwol exile site behind The King's Warden: ferry, fees, Jangneung tomb and trains from Seoul, checked November 28, 2026.", "s": "Culture"},
- {"t": "Korean Sunscreen: How to Choose and Where to Buy", "u": "/korean-sunscreen-spf-pa-buying-guide", "p": "2026-11-28", "i": "/images/korean-sunscreen-spf-pa-buying-guide.svg", "d": "Read SPF and PA labels, pick a texture, find where to buy sunscreen in Korea and pack it for flights, checked November 28, 2026.", "s": "Culture"}
+ {"t": "Korean Sunscreen: How to Choose and Where to Buy", "u": "/korean-sunscreen-spf-pa-buying-guide", "p": "2026-11-28", "i": "/images/korean-sunscreen-spf-pa-buying-guide.svg", "d": "Read SPF and PA labels, pick a texture, find where to buy sunscreen in Korea and pack it for flights, checked November 28, 2026.", "s": "Culture"},
+ {
+ "t": "Korean Winter Food: Which Soups and Snacks to Try",
+ "u": "/korean-winter-soups-and-snacks",
+ "p": "2026-11-29",
+ "i": "/images/korean-winter-soups-and-snacks.svg",
+ "d": "Gomtang, tteokguk and kalguksu plus hotteok and bungeoppang: how to order, what to ask and prices from about 2,000 won, checked November 29, 2026.",
+ "s": "Food"
+}
 ];
