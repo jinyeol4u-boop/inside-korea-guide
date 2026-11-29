@@ -1252,5 +1252,13 @@ window.IKG_INDEX=[
  "i": "/images/korean-winter-soups-and-snacks.svg",
  "d": "Gomtang, tteokguk and kalguksu plus hotteok and bungeoppang: how to order, what to ask and prices from about 2,000 won, checked November 29, 2026.",
  "s": "Food"
-}
+},
+ {
+   "t": "Can You Visit K-Pop Agency Buildings in Seoul?",
+   "u": "/visit-kpop-agency-buildings-seoul",
+   "p": "2026-11-29",
+   "i": "/images/visit-kpop-agency-buildings-seoul.svg",
+   "d": "Where HYBE, SM, JYP and YG are, what you can enter, and how to visit respectfully, checked November 29, 2026.",
+   "s": "Culture"
+ }
 ];
