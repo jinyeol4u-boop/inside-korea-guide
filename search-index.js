@@ -1268,5 +1268,13 @@ window.IKG_INDEX=[
   "i": "/images/new-kdramas-december-2026.svg",
   "d": "December 2026 K-drama premiere dates, times, channels and streaming services, checked November 30, 2026.",
   "s": "Culture"
+ },
+ {
+  "t": "Korea in January: Weather, Events and What to Pack",
+  "u": "/korea-in-january-weather-events",
+  "p": "2026-11-30",
+  "i": "/images/korea-in-january-weather-events.svg",
+  "d": "Seoul and Busan January temperatures, 2027 holidays, first sunrise time and ice festival dates, checked November 30, 2026.",
+  "s": "Plan Your Trip"
  }
 ];
