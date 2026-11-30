@@ -1260,5 +1260,13 @@ window.IKG_INDEX=[
    "i": "/images/visit-kpop-agency-buildings-seoul.svg",
    "d": "Where HYBE, SM, JYP and YG are, what you can enter, and how to visit respectfully, checked November 29, 2026.",
    "s": "Culture"
+ },
+ {
+  "t": "New K-Dramas in December 2026: What's Airing?",
+  "u": "/new-kdramas-december-2026",
+  "p": "2026-11-30",
+  "i": "/images/new-kdramas-december-2026.svg",
+  "d": "December 2026 K-drama premiere dates, times, channels and streaming services, checked November 30, 2026.",
+  "s": "Culture"
  }
 ];
