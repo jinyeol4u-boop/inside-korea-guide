@@ -1284,5 +1284,13 @@ window.IKG_INDEX=[
    "i": "/images/olive-young-vs-department-store-cosmetics.svg",
    "d": "Olive Young, department store counters, brand shops and duty free compared, with refund rules, checked December 1, 2026.",
    "s": "Culture"
+ },
+ {
+   "t": "Korean Movies This Winter: Where to Find English Subtitles",
+   "u": "/korean-movies-english-subtitles-winter",
+   "p": "2026-12-01",
+   "i": "/images/korean-movies-english-subtitles-winter.svg",
+   "d": "Subtitled Korean film screenings, free KOFA shows, winter releases and ticket tips, checked December 1, 2026.",
+   "s": "Culture"
  }
 ];
