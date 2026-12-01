@@ -1276,5 +1276,13 @@ window.IKG_INDEX=[
   "i": "/images/korea-in-january-weather-events.svg",
   "d": "Seoul and Busan January temperatures, 2027 holidays, first sunrise time and ice festival dates, checked November 30, 2026.",
   "s": "Plan Your Trip"
+ },
+ {
+   "t": "Olive Young vs Department Store: Where to Buy Cosmetics?",
+   "u": "/olive-young-vs-department-store-cosmetics",
+   "p": "2026-12-01",
+   "i": "/images/olive-young-vs-department-store-cosmetics.svg",
+   "d": "Olive Young, department store counters, brand shops and duty free compared, with refund rules, checked December 1, 2026.",
+   "s": "Culture"
  }
 ];
