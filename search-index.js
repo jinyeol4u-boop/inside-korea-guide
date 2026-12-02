@@ -1300,5 +1300,13 @@ window.IKG_INDEX=[
    "i": "/images/kpop-concert-tickets-korea-foreigners.svg",
    "d": "Global ticket sites, passport-matched accounts, presale, mobile tickets and the new resale rules, checked December 2, 2026.",
    "s": "Culture"
- }
+ },
+ {
+   "t": "Seoul Christmas Lights and Markets 2026: When and Where?",
+   "u": "/seoul-christmas-lights-markets-2026",
+   "p": "2026-12-02",
+   "i": "/images/seoul-christmas-lights-markets-2026.svg",
+   "d": "Gwanghwamun Market, lantern festival, Myeongdong and Jamsil dates, hours and costs, checked December 2, 2026.",
+   "s": "Destinations"
+}
 ];
