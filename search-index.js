@@ -1292,5 +1292,13 @@ window.IKG_INDEX=[
    "i": "/images/korean-movies-english-subtitles-winter.svg",
    "d": "Subtitled Korean film screenings, free KOFA shows, winter releases and ticket tips, checked December 1, 2026.",
    "s": "Culture"
+ },
+ {
+   "t": "How to Buy K-Pop Concert Tickets in Korea",
+   "u": "/kpop-concert-tickets-korea-foreigners",
+   "p": "2026-12-02",
+   "i": "/images/kpop-concert-tickets-korea-foreigners.svg",
+   "d": "Global ticket sites, passport-matched accounts, presale, mobile tickets and the new resale rules, checked December 2, 2026.",
+   "s": "Culture"
  }
 ];
