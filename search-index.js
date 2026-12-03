@@ -1308,5 +1308,13 @@ window.IKG_INDEX=[
    "i": "/images/seoul-christmas-lights-markets-2026.svg",
    "d": "Gwanghwamun Market, lantern festival, Myeongdong and Jamsil dates, hours and costs, checked December 2, 2026.",
    "s": "Destinations"
-}
+},
+ {
+   "t": "K-Drama Filming Locations in Busan: Where to Go?",
+   "u": "/kdrama-filming-locations-busan",
+   "p": "2026-12-03",
+   "i": "/images/kdrama-filming-locations-busan.svg",
+   "d": "Seven Busan drama and film spots with metro and bus routes, costs and etiquette, checked December 3, 2026.",
+   "s": "Culture"
+ }
 ];
