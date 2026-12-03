@@ -1316,5 +1316,13 @@ window.IKG_INDEX=[
    "i": "/images/kdrama-filming-locations-busan.svg",
    "d": "Seven Busan drama and film spots with metro and bus routes, costs and etiquette, checked December 3, 2026.",
    "s": "Culture"
- }
+ },
+ {
+   "t": "Korean Skin Clinics for Tourists: What to Know",
+   "u": "/korea-skin-clinic-tourist-guide",
+   "p": "2026-12-03",
+   "i": "/images/korea-skin-clinic-tourist-guide.svg",
+   "d": "Clinic registration, written costs, VAT refund status, visa routes and help contacts, checked December 3, 2026.",
+   "s": "Culture"
+}
 ];
