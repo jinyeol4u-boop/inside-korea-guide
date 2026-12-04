@@ -1332,5 +1332,13 @@ window.IKG_INDEX=[
   "i": "/images/ktx-eum-routes-how-to-ride.svg",
   "d": "KTX-Eum routes, Seoul departure stations, approximate fares, booking and refunds, checked December 4, 2026.",
   "s": "Getting Around"
- }
+ },
+ {
+ "t": "K-Pop Dance Classes in Seoul: How Do Tourists Book?",
+ "u": "/kpop-dance-classes-seoul-tourists",
+ "p": "2026-12-04",
+ "i": "/images/kpop-dance-classes-seoul-tourists.svg",
+ "d": "Seoul K-pop dance class options, listed prices, booking and refund rules, checked December 4, 2026.",
+ "s": "Culture"
+}
 ];
