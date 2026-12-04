@@ -1324,5 +1324,13 @@ window.IKG_INDEX=[
    "i": "/images/korea-skin-clinic-tourist-guide.svg",
    "d": "Clinic registration, written costs, VAT refund status, visa routes and help contacts, checked December 3, 2026.",
    "s": "Culture"
-}
+},
+ {
+  "t": "KTX-Eum Explained: What Routes Does It Run?",
+  "u": "/ktx-eum-routes-how-to-ride",
+  "p": "2026-12-04",
+  "i": "/images/ktx-eum-routes-how-to-ride.svg",
+  "d": "KTX-Eum routes, Seoul departure stations, approximate fares, booking and refunds, checked December 4, 2026.",
+  "s": "Getting Around"
+ }
 ];
