@@ -1340,5 +1340,6 @@ window.IKG_INDEX=[
  "i": "/images/kpop-dance-classes-seoul-tourists.svg",
  "d": "Seoul K-pop dance class options, listed prices, booking and refund rules, checked December 4, 2026.",
  "s": "Culture"
-}
+},
+  {"t": "Korean Drama Sets You Can Visit: Which One Fits You?", "u": "/korean-drama-open-sets-guide", "p": "2026-12-05", "i": "/images/korean-drama-open-sets-guide.svg", "d": "Compare drama open sets in Yongin, Mungyeong, Buan and Changwon by fee, winter hours and access.", "s": "Culture"}
 ];
