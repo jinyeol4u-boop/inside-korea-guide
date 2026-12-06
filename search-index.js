@@ -1342,5 +1342,6 @@ window.IKG_INDEX=[
  "s": "Culture"
 },
   {"t": "Korean Drama Sets You Can Visit: Which One Fits You?", "u": "/korean-drama-open-sets-guide", "p": "2026-12-05", "i": "/images/korean-drama-open-sets-guide.svg", "d": "Compare drama open sets in Yongin, Mungyeong, Buan and Changwon by fee, winter hours and access.", "s": "Culture"},
-  {"t": "Korean Film Museum in Seoul: Is It Free to Visit?", "u": "/korean-film-museum-seoul-cinematheque", "p": "2026-12-05", "i": "/images/korean-film-museum-seoul-cinematheque.svg", "d": "Free film museum and cinema screenings in Sangam: hours, tickets, subtitles and directions.", "s": "Culture"}
+  {"t": "Korean Film Museum in Seoul: Is It Free to Visit?", "u": "/korean-film-museum-seoul-cinematheque", "p": "2026-12-05", "i": "/images/korean-film-museum-seoul-cinematheque.svg", "d": "Free film museum and cinema screenings in Sangam: hours, tickets, subtitles and directions.", "s": "Culture"},
+  {"t": "K-Beauty Souvenirs Under 10,000 Won: What to Buy?", "u": "/k-beauty-souvenirs-under-10000-won", "p": "2026-12-06", "i": "/images/k-beauty-souvenirs-under-10000-won.svg", "d": "Budget K-beauty gifts, where to buy them, label checks, tax refund minimum and flight liquid rules.", "s": "Culture"}
 ];
