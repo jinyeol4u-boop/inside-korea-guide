@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="City stairway, tunnel, pizza box, sugar candy, paper tiles and clapperboard">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a67"/><stop offset="1" stop-color="#f6a97a"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#sky)"/>
+<circle cx="1050" cy="120" r="55" fill="#ffe7a8"/>
+<g fill="#4a5784"><path d="M40 300h120v360H40zM180 230h90v430h-90zM800 250h130v410H800zM950 320h210v340H950z"/></g>
+<g fill="#ffd76a"><path d="M60 330h22v22H60zM110 380h22v22h-22zM200 260h18v22h-18zM830 285h24v24h-24zM880 345h24v24h-24zM990 350h24v24h-24zM1080 410h24v24h-24z"/></g>
+<path d="M520 660V400a150 150 0 0 1 300 0v260z" fill="#8c7b75"/><path d="M560 660V410a110 110 0 0 1 220 0v250z" fill="#1d1f33"/>
+<path d="M150 660h520v40H150z" fill="#cfd6e1"/><path d="M198 620h472v40H198z" fill="#b9c2d0"/><path d="M246 580h424v40H246z" fill="#cfd6e1"/><path d="M294 540h376v40H294z" fill="#b9c2d0"/><path d="M342 500h328v40H342z" fill="#cfd6e1"/><path d="M390 460h280v40H390z" fill="#b9c2d0"/><path d="M438 420h232v40H438z" fill="#cfd6e1"/><path d="M486 380h184v40H486z" fill="#b9c2d0"/>
+<path d="M150 650 534 330" stroke="#e2574c" stroke-width="12" fill="none"/><path d="M150 650v40M278 543v60M406 437v70M534 330v75" stroke="#e2574c" stroke-width="9"/>
+<rect y="700" width="1200" height="50" fill="#33384f"/>
+<g transform="translate(760 560)"><path d="M0 40 40 0h230l-35 40z" fill="#e9c48f"/><path d="M0 40h235v90H0z" fill="#d7a96b"/><path d="M235 40 270 0v90l-35 40z" fill="#b98a50"/><circle cx="118" cy="85" r="28" fill="#fff3dc"/></g>
+<g transform="translate(1085 600)"><circle r="85" fill="#d88a2d"/><circle r="70" fill="#eaa645"/><path d="M0-48 12-15 47-14 19 7 29 41 0 21-29 41-19 7-47-14-12-15z" fill="none" stroke="#a9621a" stroke-width="7"/></g>
+<g transform="translate(120 150) rotate(-10)"><rect width="240" height="130" rx="8" fill="#f4f1ea"/><rect y="-42" width="240" height="36" rx="5" fill="#222" transform="rotate(-6)"/><path d="M30-46l30-3-18 34-30 3zM100-53l30-3-18 34-30 3zM170-60l30-3-18 34-30 3z" fill="#fff"/><path d="M20 35h200M20 70h200M20 105h120" stroke="#444" stroke-width="8"/></g>
+<g transform="translate(60 590)"><rect width="90" height="90" fill="#3a9d7c" transform="rotate(12 45 45)"/><path d="M0 0 90 90M90 0 0 90" stroke="#27705a" stroke-width="7" transform="rotate(12 45 45)"/><g transform="translate(75 40) rotate(-14 40 40)"><rect width="80" height="80" fill="#f2c14e"/><path d="M0 0 80 80M80 0 0 80" stroke="#c0912a" stroke-width="7"/></g></g>
+</svg>
