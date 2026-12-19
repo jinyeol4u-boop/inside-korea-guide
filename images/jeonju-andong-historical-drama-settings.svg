@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Illustration of a river bend with a thatched village, a hanok gate and a clapperboard">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8"/><stop offset="1" stop-color="#fff3dc"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#sky)"/>
+<circle cx="930" cy="170" r="80" fill="#ff8a5c"/>
+<path d="M0 470 L180 300 L330 420 L520 250 L720 430 L900 320 L1200 470 V750 H0Z" fill="#7fb59a"/>
+<path d="M0 520 L220 390 L420 490 L640 360 L860 500 L1060 400 L1200 500 V750 H0Z" fill="#4f9a7b"/>
+<path d="M0 600 C250 540 420 650 640 600 C860 550 1000 640 1200 580 V750 H0Z" fill="#6ec1e4"/>
+<path d="M0 650 C250 600 420 700 640 650 C860 610 1000 690 1200 640 V750 H0Z" fill="#4aa8d3"/>
+<g fill="#8b5a3c"><rect x="120" y="440" width="260" height="14"/><rect x="150" y="454" width="14" height="80"/><rect x="336" y="454" width="14" height="80"/></g>
+<path d="M90 440 Q250 380 410 440 Q330 425 250 405 Q170 425 90 440Z" fill="#3b3b4f"/>
+<g fill="#b8814f"><path d="M520 520 L560 480 L680 480 L720 520Z"/><rect x="545" y="520" width="150" height="70"/></g>
+<path d="M505 522 Q620 440 735 522 Z" fill="#d9b56a"/><rect x="600" y="540" width="40" height="50" fill="#6b4a2f"/>
+<g fill="#e05a47"><path d="M820 380 L1030 330 L1050 410 L840 460Z"/></g>
+<path d="M820 380 L1030 330 L1020 300 L810 350Z" fill="#2b2b3a"/>
+<g stroke="#fff" stroke-width="14"><path d="M840 360 L860 330 M890 350 L910 320 M940 340 L960 310 M990 330 L1010 300"/></g>
+<g fill="#2b2b3a"><circle cx="150" cy="260" r="6"/><circle cx="1100" cy="240" r="5"/></g>
+<g fill="#fff"><ellipse cx="260" cy="150" rx="70" ry="22"/><ellipse cx="310" cy="135" rx="50" ry="20"/><ellipse cx="620" cy="110" rx="80" ry="22"/></g>
+</svg>
