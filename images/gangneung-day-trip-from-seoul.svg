@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Illustration of a white high-speed train beside a sandy beach, calm sea, a seaside cafe and a takeaway coffee cup">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9a8"/><stop offset="1" stop-color="#bfe6f5"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3aa6d6"/><stop offset="1" stop-color="#1f78b4"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#sky)"/>
+<circle cx="900" cy="250" r="80" fill="#ff9a3c"/>
+<g fill="#fff" opacity=".9"><ellipse cx="220" cy="110" rx="100" ry="26"/><ellipse cx="300" cy="90" rx="60" ry="22"/><ellipse cx="620" cy="150" rx="80" ry="20"/></g>
+<rect y="300" width="1200" height="190" fill="url(#sea)"/>
+<g fill="none" stroke="#fff" stroke-width="5" opacity=".7" stroke-linecap="round"><path d="M60 360q30-18 60 0t60 0"/><path d="M420 400q30-18 60 0t60 0"/><path d="M760 350q30-18 60 0t60 0"/><path d="M980 420q30-18 60 0t60 0"/></g>
+<path d="M0 470 Q300 440 600 468 T1200 460 V600 H0Z" fill="#f2dfb2"/>
+<rect y="600" width="1200" height="150" fill="#d8c28c"/>
+<rect y="598" width="1200" height="10" fill="#b99f68"/>
+<!-- train -->
+<g>
+<rect x="90" y="520" width="520" height="90" rx="40" fill="#fdfdfd" stroke="#9aa5b1" stroke-width="3"/>
+<path d="M610 540 q70 20 90 70 h-90z" fill="#fdfdfd" stroke="#9aa5b1" stroke-width="3"/>
+<rect x="90" y="570" width="610" height="14" fill="#1f5fbf"/>
+<g fill="#7fb8e6"><rect x="130" y="538" width="60" height="26" rx="6"/><rect x="215" y="538" width="60" height="26" rx="6"/><rect x="300" y="538" width="60" height="26" rx="6"/><rect x="385" y="538" width="60" height="26" rx="6"/><rect x="470" y="538" width="60" height="26" rx="6"/><rect x="620" y="544" width="48" height="22" rx="6"/></g>
+<circle cx="190" cy="615" r="14" fill="#444"/><circle cx="330" cy="615" r="14" fill="#444"/><circle cx="470" cy="615" r="14" fill="#444"/><circle cx="600" cy="615" r="14" fill="#444"/>
+</g>
+<rect x="0" y="624" width="1200" height="8" fill="#8a7a58"/>
+<!-- cafe -->
+<g>
+<rect x="760" y="440" width="260" height="140" fill="#f7efe2"/>
+<path d="M740 445 L890 380 L1040 445Z" fill="#c8553d"/>
+<rect x="790" y="480" width="70" height="100" fill="#6b4a32"/>
+<rect x="885" y="480" width="110" height="60" fill="#9fd3ea" stroke="#6b4a32" stroke-width="5"/>
+<rect x="800" y="418" width="180" height="26" rx="6" fill="#fff" opacity=".0"/>
+</g>
+<!-- coffee cup -->
+<g transform="translate(930 560)">
+<path d="M0 0h90l-14 130h-62z" fill="#fff" stroke="#b6893a" stroke-width="4"/>
+<rect x="-6" y="-14" width="102" height="18" rx="6" fill="#6b4226"/>
+<rect x="6" y="40" width="78" height="46" fill="#a8683a"/>
+<g fill="none" stroke="#fff" stroke-width="6" opacity=".9" stroke-linecap="round"><path d="M30 -34q-10-18 0-34"/><path d="M60 -34q-10-18 0-34"/></g>
+</g>
+<g fill="#ff6f61"><circle cx="1130" cy="640" r="18"/></g>
+<g fill="#4caf7d"><path d="M60 680q20-60 40 0z"/><path d="M110 690q20-50 40 0z"/></g>
+</svg>
