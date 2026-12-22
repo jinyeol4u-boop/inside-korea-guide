@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Noodle cup, rice cakes and gimbap beside a river">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE3B8"/><stop offset="1" stop-color="#FFC9A3"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#sky)"/>
+<circle cx="980" cy="150" r="70" fill="#FFF3D6"/>
+<path d="M0 420 Q300 380 600 420 T1200 410 V520 H0Z" fill="#7EC8C8"/>
+<path d="M0 450 Q300 420 600 450 T1200 445" fill="none" stroke="#B8E6E3" stroke-width="6"/>
+<path d="M0 480 Q300 455 600 480 T1200 475" fill="none" stroke="#B8E6E3" stroke-width="4"/>
+<path d="M0 330 L120 270 L240 330 L360 250 L480 330 L600 290 L720 345 L860 265 L1000 335 L1200 285 V430 H0Z" fill="#9BBF8A"/>
+<rect y="520" width="1200" height="230" fill="#C98E5A"/>
+<rect y="520" width="1200" height="16" fill="#A8723F"/>
+<!-- noodle cup -->
+<g transform="translate(180,300)">
+<path d="M0 60 H260 L230 300 H30Z" fill="#E94B3C"/>
+<rect x="-10" y="40" width="280" height="30" rx="8" fill="#F7F1E3"/>
+<path d="M20 150 H240 L232 200 H28Z" fill="#FFD23F"/>
+<circle cx="130" cy="250" r="26" fill="#F7F1E3"/>
+<path d="M60 40 q-25 -50 0 -90 q25 -40 0 -80" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+<path d="M130 40 q-25 -50 0 -90 q25 -40 0 -80" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+<path d="M200 40 q-25 -50 0 -90 q25 -40 0 -80" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+<rect x="150" y="-60" width="10" height="140" rx="5" fill="#5B3A29" transform="rotate(20 155 10)"/>
+<rect x="175" y="-60" width="10" height="140" rx="5" fill="#5B3A29" transform="rotate(30 180 10)"/>
+</g>
+<!-- plate of rice cakes -->
+<g transform="translate(560,470)">
+<ellipse cx="170" cy="120" rx="190" ry="55" fill="#F7F1E3"/>
+<ellipse cx="170" cy="105" rx="165" ry="42" fill="#D8362B"/>
+<g fill="#FBE9CF" stroke="#E9C79A" stroke-width="3">
+<rect x="60" y="70" width="80" height="26" rx="13" transform="rotate(-12 100 83)"/>
+<rect x="150" y="62" width="80" height="26" rx="13" transform="rotate(8 190 75)"/>
+<rect x="230" y="78" width="80" height="26" rx="13" transform="rotate(-6 270 91)"/>
+<rect x="110" y="98" width="80" height="26" rx="13" transform="rotate(10 150 111)"/>
+<rect x="200" y="100" width="80" height="26" rx="13" transform="rotate(-10 240 113)"/>
+</g>
+<g fill="#2F7D32"><circle cx="120" cy="60" r="5"/><circle cx="260" cy="64" r="5"/><circle cx="190" cy="128" r="5"/></g>
+</g>
+<!-- gimbap -->
+<g transform="translate(900,500)">
+<ellipse cx="90" cy="110" rx="130" ry="36" fill="#F7F1E3"/>
+<g>
+<circle cx="40" cy="70" r="42" fill="#1F2D2B"/><circle cx="40" cy="70" r="33" fill="#F7F1E3"/>
+<circle cx="30" cy="66" r="8" fill="#FFD23F"/><circle cx="48" cy="62" r="7" fill="#E94B3C"/><circle cx="42" cy="80" r="7" fill="#4CAF50"/>
+<circle cx="130" cy="70" r="42" fill="#1F2D2B"/><circle cx="130" cy="70" r="33" fill="#F7F1E3"/>
+<circle cx="120" cy="66" r="8" fill="#FFD23F"/><circle cx="138" cy="62" r="7" fill="#E94B3C"/><circle cx="132" cy="80" r="7" fill="#4CAF50"/>
+</g>
+</g>
+<!-- stars/hearts -->
+<g fill="#fff" opacity=".9"><path d="M90 120 l8 18 20 2 -15 13 5 20 -18 -10 -18 10 5 -20 -15 -13 20 -2z"/><path d="M760 90 l6 14 15 2 -11 10 4 15 -14 -8 -14 8 4 -15 -11 -10 15 -2z"/></g>
+</svg>
