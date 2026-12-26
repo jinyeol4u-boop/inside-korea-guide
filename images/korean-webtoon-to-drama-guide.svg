@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9D6"/><stop offset="1" stop-color="#D8F0FF"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<circle cx="1020" cy="120" r="70" fill="#FFD166"/><circle cx="140" cy="640" r="90" fill="#A8E6CF"/>
+<rect x="150" y="90" width="330" height="580" rx="42" fill="#2B2D42"/>
+<rect x="170" y="125" width="290" height="510" rx="20" fill="#fff"/>
+<rect x="185" y="140" width="260" height="130" rx="10" fill="#FF8FAB"/><circle cx="260" cy="205" r="34" fill="#FFE5EC"/><rect x="320" y="175" width="100" height="14" rx="7" fill="#fff"/><rect x="320" y="200" width="70" height="14" rx="7" fill="#fff"/>
+<rect x="185" y="285" width="260" height="150" rx="10" fill="#8ECAE6"/><path d="M200 420 L270 330 L330 400 L380 350 L430 420Z" fill="#219EBC"/><circle cx="400" cy="320" r="18" fill="#FFD166"/>
+<rect x="185" y="450" width="260" height="170" rx="10" fill="#B8F2A5"/><ellipse cx="315" cy="535" rx="90" ry="50" fill="#fff"/><text x="315" y="548" font-family="Arial" font-size="36" font-weight="700" text-anchor="middle" fill="#2B2D42">WOW!</text>
+<g transform="translate(600 300) rotate(-8)"><rect width="420" height="270" rx="14" fill="#2B2D42"/><rect y="-50" width="420" height="60" rx="10" fill="#fff"/>
+<path d="M0 -50 L70 10 H20 L-30 -50Z M110 -50 L180 10 H130 L80 -50Z M220 -50 L290 10 H240 L190 -50Z M330 -50 L400 10 H350 L300 -50Z" fill="#2B2D42"/>
+<rect x="40" y="60" width="340" height="14" rx="7" fill="#8D99AE"/><rect x="40" y="95" width="260" height="14" rx="7" fill="#8D99AE"/><rect x="40" y="130" width="300" height="14" rx="7" fill="#8D99AE"/><circle cx="350" cy="215" r="26" fill="#EF476F"/></g>
+<g transform="translate(700 580)"><rect width="320" height="38" rx="6" fill="#06D6A0"/><rect y="38" width="300" height="38" rx="6" fill="#FFD166"/><rect y="76" width="340" height="38" rx="6" fill="#EF476F"/></g>
+<g transform="translate(860 110)"><path d="M0 0 H240 a30 30 0 0 1 30 30 V90 a30 30 0 0 1 -30 30 H110 L60 160 L70 120 H0 a30 30 0 0 1 -30 -30 V30 a30 30 0 0 1 30 -30Z" fill="#fff" stroke="#2B2D42" stroke-width="6"/><circle cx="60" cy="60" r="10" fill="#2B2D42"/><circle cx="125" cy="60" r="10" fill="#2B2D42"/><circle cx="190" cy="60" r="10" fill="#2B2D42"/></g>
+</svg>
