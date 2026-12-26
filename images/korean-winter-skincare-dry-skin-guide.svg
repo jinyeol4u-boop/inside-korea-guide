@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Snowflakes, a cream jar, a pump bottle, a sunscreen tube, a scarf and a humidifier on a pale blue winter background">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCEBFA"/><stop offset="1" stop-color="#B9D4F0"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9">
+<g transform="translate(180,150)"><path d="M0-50V50M-43-25L43 25M-43 25L43-25"/></g>
+<g transform="translate(540,100) scale(.7)"><path d="M0-50V50M-43-25L43 25M-43 25L43-25"/></g>
+<g transform="translate(900,170) scale(1.2)"><path d="M0-50V50M-43-25L43 25M-43 25L43-25"/></g>
+<g transform="translate(1060,70) scale(.6)"><path d="M0-50V50M-43-25L43 25M-43 25L43-25"/></g>
+<g transform="translate(330,60) scale(.5)"><path d="M0-50V50M-43-25L43 25M-43 25L43-25"/></g></g>
+<rect y="560" width="1200" height="190" fill="#F4F9FF"/>
+<rect y="548" width="1200" height="20" fill="#FFFFFF"/>
+<g transform="translate(120,430)"><rect width="200" height="30" rx="8" fill="#5B8DB8"/><rect y="30" width="200" height="100" rx="14" fill="#FFFFFF"/><rect x="20" y="62" width="160" height="34" rx="8" fill="#BFE3D0"/></g>
+<g transform="translate(400,330)"><rect x="55" width="50" height="40" rx="8" fill="#5B8DB8"/><rect x="85" y="-20" width="70" height="16" rx="6" fill="#5B8DB8"/><rect y="40" width="160" height="190" rx="22" fill="#F7E6B8"/><rect x="25" y="100" width="110" height="60" rx="10" fill="#FFFFFF"/></g>
+<g transform="translate(660,380)"><path d="M0 180 L30 0 H100 L130 180Z" fill="#FFB38A"/><rect x="30" y="-30" width="70" height="30" rx="6" fill="#5B8DB8"/><rect x="25" y="70" width="80" height="40" rx="8" fill="#FFFFFF"/></g>
+<g transform="translate(860,250)"><path d="M0 40 Q150 -20 300 40 L300 110 Q150 50 0 110Z" fill="#E8604C"/><g stroke="#fff" stroke-width="10" opacity=".8"><path d="M60 30V100M130 22V92M200 22V92M270 34V104"/></g><rect x="30" y="100" width="40" height="120" rx="14" fill="#E8604C"/></g>
+<g transform="translate(900,380)"><path d="M0 100 L20 20 H160 L180 100Z" fill="#8FB8D8" transform="translate(-0,120)"/><g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".9"><path d="M60 100 C40 70 80 60 60 30"/><path d="M100 100 C80 70 120 60 100 30"/><path d="M140 100 C120 70 160 60 140 30"/></g></g>
+</svg>
