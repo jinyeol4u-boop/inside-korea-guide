@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3F1"/><stop offset="1" stop-color="#D9E6FF"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/>
+<circle cx="1020" cy="140" r="90" fill="#FFD84D" opacity=".85"/>
+<circle cx="150" cy="620" r="120" fill="#B9F0D7" opacity=".7"/>
+<g fill="#FFFFFF" opacity=".9"><path d="M200 120l12 28 30 3-23 20 7 30-26-16-26 16 7-30-23-20 30-3z"/><path d="M930 560l9 21 23 2-17 15 5 23-20-12-20 12 5-23-17-15 23-2z"/></g>
+<rect x="110" y="470" width="980" height="40" rx="14" fill="#8A5A3C"/>
+<rect x="140" y="510" width="30" height="170" fill="#6E452B"/><rect x="1030" y="510" width="30" height="170" fill="#6E452B"/>
+<rect x="150" y="440" width="900" height="40" fill="#FFFFFF" opacity=".95"/>
+<g transform="translate(220 270)">
+<rect x="0" y="130" width="240" height="30" rx="6" fill="#FF5C9E"/><rect x="10" y="100" width="230" height="30" rx="6" fill="#6C7CFF"/><rect x="0" y="70" width="240" height="30" rx="6" fill="#28C9A5"/><rect x="14" y="40" width="226" height="30" rx="6" fill="#FFB020"/><rect x="4" y="10" width="236" height="30" rx="6" fill="#9B6BFF"/>
+</g>
+<g transform="translate(560 230) rotate(-6)">
+<rect width="230" height="230" rx="12" fill="#FFFFFF" stroke="#6C7CFF" stroke-width="6"/>
+<circle cx="115" cy="95" r="48" fill="#FFB8D6"/><path d="M40 190q75-70 150 0v40H40z" fill="#C9D3FF"/>
+<path d="M60 205c30-30 40 20 70-5s40-5 55-20" stroke="#E0307A" stroke-width="7" fill="none" stroke-linecap="round"/>
+</g>
+<g transform="translate(830 330) rotate(35)"><rect width="200" height="22" rx="8" fill="#222B45"/><path d="M200 0l34 11-34 11z" fill="#FFB020"/></g>
+<g transform="translate(850 150)"><rect width="230" height="110" rx="14" fill="#FF5C9E"/><circle cx="0" cy="55" r="16" fill="#D9E6FF"/><circle cx="230" cy="55" r="16" fill="#D9E6FF"/><path d="M60 30h110M60 55h110M60 80h70" stroke="#FFF" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(130 130)"><rect width="270" height="90" rx="45" fill="#FFFFFF"/><path d="M60 45h150" stroke="#6C7CFF" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 22"/></g>
+</svg>
